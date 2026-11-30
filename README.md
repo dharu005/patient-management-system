@@ -38,6 +38,20 @@ Open the Vite URL printed in the terminal.
 - Razorpay order creation and server-side HMAC signature verification; successful verification updates payment and bill in a DB transaction.
 - Redux Toolkit slices for auth, patients and billing; Axios bearer-token interceptor.
 
+## Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Patients
+![Patients](screenshots/patients.png)
+
+### Billing
+![Billing](screenshots/billing.png)
+
 ## API routes
 All routes are prefixed with `/api`.
 - `POST /auth/login` `{ "email":"admin@demo.com", "password":"Admin@123" }`
