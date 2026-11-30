@@ -1,0 +1,2 @@
+import { Module } from '@nestjs/common'; import { TypeOrmModule } from '@nestjs/typeorm'; import { JwtModule } from '@nestjs/jwt'; import { Bill } from './bill.entity'; import { Patient } from '../patients/patient.entity'; import { BillsController } from './bills.controller'; import { BillsService } from './bills.service';
+@Module({imports:[TypeOrmModule.forFeature([Bill,Patient]),JwtModule.register({secret:process.env.JWT_SECRET||'dev_only_change_me'})],controllers:[BillsController],providers:[BillsService]}) export class BillsModule {}
